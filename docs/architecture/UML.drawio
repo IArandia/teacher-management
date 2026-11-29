@@ -22,7 +22,7 @@
         <mxCell id="NfWydHWqjWCplqSHVWtK-7" parent="NfWydHWqjWCplqSHVWtK-5" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
           <mxGeometry height="40" width="180" y="73" as="geometry" />
         </mxCell>
-        <mxCell id="gCvFU7KVPdC0c_0uloBZ-1" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="ManageTeachers" vertex="1">
+        <mxCell id="gCvFU7KVPdC0c_0uloBZ-1" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="TeacherService" vertex="1">
           <mxGeometry height="250" width="160" x="130" y="550" as="geometry" />
         </mxCell>
         <mxCell id="gCvFU7KVPdC0c_0uloBZ-2" parent="gCvFU7KVPdC0c_0uloBZ-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- List&amp;lt;Teacher&amp;gt;: Teacher" vertex="1">
