@@ -1,0 +1,6 @@
+com/teachermanagement/domain/Teacher.class
+com/teachermanagement/domain/School.class
+com/teachermanagement/repository/TeacherRepository.class
+com/teachermanagement/service/TeacherService.class
+com/teachermanagement/presentation/App.class
+com/teachermanagement/database/DatabaseConnection.class

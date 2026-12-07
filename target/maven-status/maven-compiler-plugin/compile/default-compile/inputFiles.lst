@@ -1,0 +1,6 @@
+/home/daniel/teacher-management/src/main/java/com/teachermanagement/database/DatabaseConnection.java
+/home/daniel/teacher-management/src/main/java/com/teachermanagement/domain/School.java
+/home/daniel/teacher-management/src/main/java/com/teachermanagement/domain/Teacher.java
+/home/daniel/teacher-management/src/main/java/com/teachermanagement/presentation/App.java
+/home/daniel/teacher-management/src/main/java/com/teachermanagement/repository/TeacherRepository.java
+/home/daniel/teacher-management/src/main/java/com/teachermanagement/service/TeacherService.java
